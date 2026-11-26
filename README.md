@@ -1,8 +1,17 @@
-# Claudemon
+<h1 align="center">Claudemon</h1>
 
-**See what Claude Code is doing. Live.**
+<p align="center"><strong>See what Claude Code is doing. Live.</strong><br>
+Sessions · Agents · Tokens · Speed · Models · Limits</p>
 
-Sessions · Agents · Tokens · Speed · Models · Limits
+<p align="center">
+  <img src="https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white" alt="macOS">
+  <img src="https://img.shields.io/badge/Windows-0078D4?style=flat-square" alt="Windows">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux">
+  <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/data-stays_on_your_machine-2EA44F?style=flat-square" alt="Data stays on your machine">
+  <img src="https://img.shields.io/badge/license-MIT-blue?style=flat-square" alt="MIT license">
+</p>
 
 A tiny floating window for macOS, Windows and Linux that shows what every Claude Code session and agent is doing right now, read from Claude Code's local logs. Nothing leaves your computer.
 
