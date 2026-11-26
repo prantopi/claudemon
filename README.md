@@ -1,7 +1,9 @@
-<h1 align="center">Claudemon</h1>
-
-<p align="center"><strong>See what Claude Code is doing. Live.</strong><br>
-Sessions · Agents · Tokens · Speed · Models · Limits</p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/banner-dark.svg">
+    <img src="docs/banner-light.svg" width="100%" alt="Claudemon: see what Claude Code is doing, live. A tiny floating window for macOS, Windows and Linux showing sessions, agents, tokens, speed, models and limits.">
+  </picture>
+</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white" alt="macOS">
